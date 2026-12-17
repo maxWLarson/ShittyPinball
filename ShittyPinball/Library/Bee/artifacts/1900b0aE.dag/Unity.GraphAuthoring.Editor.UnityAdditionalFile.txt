@@ -1,1 +1,1 @@
-C:\Users\max.wilhelmsson1\Documents\Shittypinball\ShittyPinball
+C:\Users\max.wilhelmsson1\GodotProjects\ShittyPinball\ShittyPinball

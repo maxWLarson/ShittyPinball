@@ -152,3 +152,6 @@ crashlytics-build.properties
 *.sln
 *.suo
 *.user
+
+dir_to_ignore/ShittyPinball/Library/DataStore
+/ShittyPinball/Library/DataStore

@@ -1,1 +1,5 @@
-sceneSetups: []
+sceneSetups:
+- path: SceneTemplates/InMemory/09406e0247fd4be59d3a9b6025f6100f/Untitled.unity
+  isLoaded: 1
+  isActive: 1
+  isSubScene: 0
